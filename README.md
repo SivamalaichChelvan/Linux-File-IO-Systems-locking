@@ -116,5 +116,5 @@ int main(int argc, char *argv[]) {
 
 
 
-# RESULT:
+## RESULT:
 The programs are executed successfully.
